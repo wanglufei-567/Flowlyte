@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A10000000000000000000001 /* FlowlyteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* FlowlyteApp.swift */; };
+        A10000000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000022 /* Assets.xcassets */; };
+        A10000000000000000000003 /* rain.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* rain.wav */; };
+        A10000000000000000000004 /* stream.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000024 /* stream.wav */; };
+        A10000000000000000000005 /* forest.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* forest.wav */; };
+        A10000000000000000000006 /* ocean.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000026 /* ocean.wav */; };
+        A10000000000000000000007 /* fan.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000027 /* fan.wav */; };
+        A10000000000000000000008 /* cafe.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000028 /* cafe.wav */; };
+        B10000000000000000000001 /* thunderstorm.wav in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* thunderstorm.wav */; };
+        B10000000000000000000002 /* fireplace.wav in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* fireplace.wav */; };
+        B10000000000000000000003 /* wind.wav in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* wind.wav */; };
+        B10000000000000000000005 /* rain.png in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* rain.png */; };
+        B10000000000000000000006 /* ocean.png in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* ocean.png */; };
+        B10000000000000000000007 /* stream.png in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* stream.png */; };
+        B10000000000000000000008 /* forest.png in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000008 /* forest.png */; };
+        B10000000000000000000009 /* thunderstorm.png in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* thunderstorm.png */; };
+        B1000000000000000000000A /* fireplace.png in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000A /* fireplace.png */; };
+        B1000000000000000000000B /* wind.png in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000B /* wind.png */; };
+        B1000000000000000000000C /* fan.png in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000C /* fan.png */; };
+        B1000000000000000000000D /* cafe.png in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000D /* cafe.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A10000000000000000000010 /* Flowlyte.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flowlyte.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A10000000000000000000021 /* FlowlyteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowlyteApp.swift; sourceTree = "<group>"; };
+        A10000000000000000000022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+        A10000000000000000000023 /* rain.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/rain.wav; sourceTree = "<group>"; };
+        A10000000000000000000024 /* stream.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/stream.wav; sourceTree = "<group>"; };
+        A10000000000000000000025 /* forest.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/forest.wav; sourceTree = "<group>"; };
+        A10000000000000000000026 /* ocean.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/ocean.wav; sourceTree = "<group>"; };
+        A10000000000000000000027 /* fan.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/fan.wav; sourceTree = "<group>"; };
+        A10000000000000000000028 /* cafe.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/cafe.wav; sourceTree = "<group>"; };
+        A1000000000000000000002B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        B20000000000000000000001 /* thunderstorm.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/thunderstorm.wav; sourceTree = "<group>"; };
+        B20000000000000000000002 /* fireplace.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/fireplace.wav; sourceTree = "<group>"; };
+        B20000000000000000000003 /* wind.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Resources/Audio/wind.wav; sourceTree = "<group>"; };
+        B20000000000000000000005 /* rain.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/rain.png; sourceTree = "<group>"; };
+        B20000000000000000000006 /* ocean.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/ocean.png; sourceTree = "<group>"; };
+        B20000000000000000000007 /* stream.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/stream.png; sourceTree = "<group>"; };
+        B20000000000000000000008 /* forest.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/forest.png; sourceTree = "<group>"; };
+        B20000000000000000000009 /* thunderstorm.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/thunderstorm.png; sourceTree = "<group>"; };
+        B2000000000000000000000A /* fireplace.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/fireplace.png; sourceTree = "<group>"; };
+        B2000000000000000000000B /* wind.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/wind.png; sourceTree = "<group>"; };
+        B2000000000000000000000C /* fan.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/fan.png; sourceTree = "<group>"; };
+        B2000000000000000000000D /* cafe.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Resources/Backgrounds/cafe.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        A10000000000000000000030 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A10000000000000000000040 = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000041 /* Flowlyte */,
+                A10000000000000000000042 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        A10000000000000000000041 /* Flowlyte */ = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000021 /* FlowlyteApp.swift */,
+                A1000000000000000000002B /* Info.plist */,
+                A10000000000000000000022 /* Assets.xcassets */,
+                A10000000000000000000043 /* Audio */,
+                B30000000000000000000001 /* Backgrounds */,
+            );
+            path = Sources/Flowlyte;
+            sourceTree = "<group>";
+        };
+        A10000000000000000000042 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000010 /* Flowlyte.app */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+        A10000000000000000000043 /* Audio */ = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000023 /* rain.wav */,
+                A10000000000000000000026 /* ocean.wav */,
+                A10000000000000000000024 /* stream.wav */,
+                A10000000000000000000025 /* forest.wav */,
+                B20000000000000000000001 /* thunderstorm.wav */,
+                B20000000000000000000002 /* fireplace.wav */,
+                B20000000000000000000003 /* wind.wav */,
+                A10000000000000000000027 /* fan.wav */,
+                A10000000000000000000028 /* cafe.wav */,
+            );
+            name = Audio;
+            sourceTree = "<group>";
+        };
+        B30000000000000000000001 /* Backgrounds */ = {
+            isa = PBXGroup;
+            children = (
+                B20000000000000000000005 /* rain.png */,
+                B20000000000000000000006 /* ocean.png */,
+                B20000000000000000000007 /* stream.png */,
+                B20000000000000000000008 /* forest.png */,
+                B20000000000000000000009 /* thunderstorm.png */,
+                B2000000000000000000000A /* fireplace.png */,
+                B2000000000000000000000B /* wind.png */,
+                B2000000000000000000000C /* fan.png */,
+                B2000000000000000000000D /* cafe.png */,
+            );
+            name = Backgrounds;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A10000000000000000000050 /* Flowlyte */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000080 /* Build configuration list for PBXNativeTarget "Flowlyte" */;
+            buildPhases = (
+                A10000000000000000000060 /* Sources */,
+                A10000000000000000000030 /* Frameworks */,
+                A10000000000000000000061 /* Resources */,
+            );
+            buildRules = (
+            );
+            dependencies = (
+            );
+            name = Flowlyte;
+            productName = Flowlyte;
+            productReference = A10000000000000000000010 /* Flowlyte.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A10000000000000000000070 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 2650;
+                LastUpgradeCheck = 2650;
+                TargetAttributes = {
+                    A10000000000000000000050 = {
+                        CreatedOnToolsVersion = 26.5;
+                    };
+                };
+            };
+            buildConfigurationList = A10000000000000000000081 /* Build configuration list for PBXProject "Flowlyte" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = zh_CN;
+            hasScannedForEncodings = 0;
+            knownRegions = (
+                zh_CN,
+                en,
+                Base,
+            );
+            mainGroup = A10000000000000000000040;
+            productRefGroup = A10000000000000000000042 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                A10000000000000000000050 /* Flowlyte */,
+            );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        A10000000000000000000061 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A10000000000000000000002 /* Assets.xcassets in Resources */,
+                A10000000000000000000003 /* rain.wav in Resources */,
+                A10000000000000000000006 /* ocean.wav in Resources */,
+                A10000000000000000000004 /* stream.wav in Resources */,
+                A10000000000000000000005 /* forest.wav in Resources */,
+                B10000000000000000000001 /* thunderstorm.wav in Resources */,
+                B10000000000000000000002 /* fireplace.wav in Resources */,
+                B10000000000000000000003 /* wind.wav in Resources */,
+                A10000000000000000000007 /* fan.wav in Resources */,
+                A10000000000000000000008 /* cafe.wav in Resources */,
+                B10000000000000000000005 /* rain.png in Resources */,
+                B10000000000000000000006 /* ocean.png in Resources */,
+                B10000000000000000000007 /* stream.png in Resources */,
+                B10000000000000000000008 /* forest.png in Resources */,
+                B10000000000000000000009 /* thunderstorm.png in Resources */,
+                B1000000000000000000000A /* fireplace.png in Resources */,
+                B1000000000000000000000B /* wind.png in Resources */,
+                B1000000000000000000000C /* fan.png in Resources */,
+                B1000000000000000000000D /* cafe.png in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A10000000000000000000060 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A10000000000000000000001 /* FlowlyteApp.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A10000000000000000000090 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_TESTABILITY = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_DYNAMIC_NO_PIC = NO;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                GCC_PREPROCESSOR_DEFINITIONS = (
+                    "DEBUG=1",
+                    "$(inherited)",
+                );
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                MACOSX_DEPLOYMENT_TARGET = 11.0;
+                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                MTL_FAST_MATH = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = macosx;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        A10000000000000000000091 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_NS_ASSERTIONS = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                MACOSX_DEPLOYMENT_TARGET = 11.0;
+                MTL_ENABLE_DEBUG_INFO = NO;
+                MTL_FAST_MATH = YES;
+                SDKROOT = macosx;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+            };
+            name = Release;
+        };
+        A10000000000000000000092 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                COMBINE_HIDPI_IMAGES = YES;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Sources/Flowlyte/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/../Frameworks",
+                );
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = io.github.wanglufei567.flowlyte;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        A10000000000000000000093 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                COMBINE_HIDPI_IMAGES = YES;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Sources/Flowlyte/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/../Frameworks",
+                );
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = io.github.wanglufei567.flowlyte;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A10000000000000000000080 /* Build configuration list for PBXNativeTarget "Flowlyte" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A10000000000000000000092 /* Debug */,
+                A10000000000000000000093 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A10000000000000000000081 /* Build configuration list for PBXProject "Flowlyte" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A10000000000000000000090 /* Debug */,
+                A10000000000000000000091 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A10000000000000000000070 /* Project object */;
+}
