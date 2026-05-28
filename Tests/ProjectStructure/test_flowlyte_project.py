@@ -13,6 +13,7 @@ VISUAL_SCRIPT = ROOT / "tools" / "scripts" / "generate_visual_assets.py"
 THIRD_PARTY_NOTICES = ROOT / "THIRD_PARTY_NOTICES.md"
 APP_ICON_SOURCE_IN_CATALOG = ROOT / "Sources" / "Flowlyte" / "Resources" / "Assets.xcassets" / "AppIcon.appiconset" / "icon-source.png"
 APP_AUDIO_DIR = ROOT / "Sources" / "Flowlyte" / "Resources" / "Audio"
+PRODUCT_SPEC = ROOT / "docs" / "specs" / "flowlyte-v0.1.md"
 
 
 class FlowlyteProjectTests(unittest.TestCase):
@@ -21,11 +22,11 @@ class FlowlyteProjectTests(unittest.TestCase):
         self.assertTrue((ROOT / "Sources" / "Flowlyte" / "Resources" / "Audio").is_dir())
         self.assertTrue((ROOT / "tools" / "scripts" / "build_release.sh").is_file())
         self.assertTrue((ROOT / "tools" / "scripts" / "create_dmg.sh").is_file())
+        self.assertTrue(PRODUCT_SPEC.is_file())
 
         self.assertFalse((ROOT / "Flowlyte").exists())
         self.assertFalse((ROOT / "scripts").exists())
         self.assertFalse((ROOT / "sounds").exists())
-        self.assertFalse((ROOT / "docs").exists())
         self.assertFalse((ROOT / "Resources" / "Screenshots").exists())
 
     def test_local_conversation_and_source_assets_are_ignored(self):
@@ -293,6 +294,15 @@ class FlowlyteProjectTests(unittest.TestCase):
         self.assertNotIn("火车", readme)
         self.assertNotIn("Pink Noise", readme)
         self.assertNotIn("Brown Noise", readme)
+        self.assertIn("默认中文", readme)
+
+    def test_product_spec_records_release_boundaries(self):
+        spec = PRODUCT_SPEC.read_text()
+        self.assertIn("Flowlyte v0.1 Spec", spec)
+        self.assertIn("Default language is Chinese", spec)
+        self.assertIn("The user-facing download asset is the DMG file", spec)
+        self.assertIn("The first release intentionally excludes Train, Pink Noise, Brown Noise, and White Noise", spec)
+        self.assertIn("codesign --verify --deep --strict", spec)
 
     def test_generated_noise_soundscapes_have_been_removed(self):
         source = APP_SOURCE.read_text()
